@@ -79,3 +79,4 @@ export const newsItems: NewsItem[] = [
   },
 ];
 // trying
+// works
